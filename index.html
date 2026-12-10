@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Collaboration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h1>Team Space</h1>
+      <div class="user-bar">
+        <input type="text" id="nameInput" placeholder="Enter your name">
+        <button id="setNameBtn">Set</button>
+        <span id="userStatus">Chatting as: Guest</span>
+      </div>
+    </div>
+
+    <div class="columns">
+      <!-- Chat Column -->
+      <div class="box">
+        <h2 class="title">Chat</h2>
+        <div id="chatBox" class="list"></div>
+        <div class="input-row">
+          <input type="text" id="msgInput" placeholder="Type a message...">
+          <button id="sendBtn" disabled>Send</button>
+        </div>
+      </div>
+
+      <!-- File Sharing Column -->
+      <div class="box">
+        <h2 class="title">Files</h2>
+        <div id="fileList" class="list"></div>
+        <div class="input-row">
+          <input type="file" id="fileInput">
+          <button id="addFileBtn">Upload</button>
+        </div>
+      </div>
+
+      <!-- Task Board Column -->
+      <div class="box">
+        <h2 class="title">Tasks</h2>
+        <div id="taskList" class="list"></div>
+        <div class="input-row">
+          <input type="text" id="taskInput" placeholder="New task...">
+          <button id="addTaskBtn">Add</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
